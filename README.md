@@ -1,21 +1,19 @@
-# Orpheuspad!
+# Corapad!
 
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/qcoral/corapad/tree/main/pcb)
 
+![picture of corapad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
 
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/qcoral/orpheuspad/tree/main/pcb)
+Corapad is a 4 key macropad with a rotary encoder, an OLED Display. It also has 2 WS2812B Leds, and uses QMK firmware
 
-![picture of orpheuspad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
-
-Orpheuspad is a 4 key macropad with a rotary encoder, an OLED Display. It also has 2 WS2812B Leds, and uses QMK firmware
-
-I designed this as a reference/example macropad for [hackpad](https://hackclub.hackpad.com), an program where you can learn how to design your own macropad and get it for free. It contains an implementation of every common part!
+I designed this as a reference/example macropad for [hackpad](https://hackclub.hackpad.com), a program where you can learn how to design your own macropad and get it for free. It contains an implementation of every common part!
 
 ## Features:
 
 - Staggered acrylic display!
 - 128x32 OLED Display for animations!
 - An EC11 Rotary encoder for whatever you want
-- 2 WS2812B RGB LEDs. One for underglow, and one that diffuses throughout the case.
+- 2 SK6812MINI-E RGB LEDs. One for underglow, and one that diffuses throughout the case.
 - 4 Cherry MX-style keys!
 - [VIA](https://www.caniusevia.com/) support!
 
@@ -39,7 +37,7 @@ Here's my PCB! It was made in KiCad. The silkscreen was imported from a Figma im
 
 I used MX_V2 for the keyswitch footprints. I think in retrospect, I should've added a ground plane
 
-## Firmware Overview
+## Firmware
 
 This hackpad uses [QMK](https://qmk.fm/) firmware for everything.
 
@@ -49,11 +47,11 @@ This hackpad uses [QMK](https://qmk.fm/) firmware for everything.
 
 <img src=assets/bongocat.png alt="Bongo Cat" width="300"/>
 
-I might add more in the future! That's it for now
+\*there's also a KMK fork for posterity, b ut
 
 ## BOM:
 
-Here should be everything you need to make this hackpad
+Here should be everything you need to make this macropad1
 
 - 4x Cherry MX Switches
 - 4x DSA Keycaps
@@ -61,8 +59,16 @@ Here should be everything you need to make this hackpad
 - 3x M3x16mm SHCS Bolts
 - 2x M3x12mm SHCS Bolts
 - 5x 1N4148 DO-35 Diodes.
-- 2x WS2812B LEDs
+- 1x SK6812MINI-E LED
 - 1x 0.91" 128x32 OLED Display
 - 1x EC11 Rotary Encoder
 - 1x XIAO RP2040
 - 1x Case (3 printed parts, 2 laser cut parts)
+
+## Other notes
+
+Footprin for the LEDs are the SK6812MINI-E built into KiCAD - this was only added in KiCAD 9.08, so if you have outdated host libs you might want to pull the latest from [main!](https://gitlab.com/kicad/libraries/kicad-symbols)
+
+Other sources:
+
+Lastly

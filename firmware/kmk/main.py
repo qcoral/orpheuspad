@@ -2,7 +2,7 @@
 
 print("Hackpad Testing!")
 
-# Basic imports for orpheuspad
+# Basic imports for corapad
 import board
 
 from kmk.kmk_keyboard import KMKKeyboard
