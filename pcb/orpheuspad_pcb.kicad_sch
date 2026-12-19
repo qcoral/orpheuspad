@@ -3369,7 +3369,7 @@
 			(uuid "bb650a45-1699-4b6d-8c03-504d4d4664a5")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D6")
 					(unit 1)
@@ -3473,7 +3473,7 @@
 			(uuid "a7173550-edc6-4d70-b699-db4675a29b3c")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D2")
 					(unit 1)
@@ -3589,7 +3589,7 @@
 			(uuid "fb3e63f5-a469-4f8c-ba34-e9b5c9a36516")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "U1")
 					(unit 1)
@@ -3666,7 +3666,7 @@
 			(uuid "75a45ce0-0251-4344-af0a-7097ea942cfb")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR04")
 					(unit 1)
@@ -3770,7 +3770,7 @@
 			(uuid "4c57ce9a-58be-4a54-9bff-a1d40427886f")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D4")
 					(unit 1)
@@ -3851,7 +3851,7 @@
 			(uuid "5cc30e0c-04f1-4bd0-bd9c-7934135e7d1b")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "SW4")
 					(unit 1)
@@ -3929,7 +3929,7 @@
 			(uuid "dbcf6e12-a0ab-49fe-9c1a-99c8ce2c7c29")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR03")
 					(unit 1)
@@ -4010,7 +4010,7 @@
 			(uuid "fcbbebf3-ff74-41e9-871a-16ca5c76582a")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "SW2")
 					(unit 1)
@@ -4088,7 +4088,7 @@
 			(uuid "0e3ea93a-7f93-45c1-9432-392b7d5f592a")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR02")
 					(unit 1)
@@ -4166,7 +4166,7 @@
 			(uuid "5fc7fadb-a1e7-41ef-be79-38769dba3e86")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR01")
 					(unit 1)
@@ -4247,7 +4247,7 @@
 			(uuid "6e818e44-89ea-43f7-a542-256260377bf4")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "SW5")
 					(unit 1)
@@ -4328,7 +4328,7 @@
 			(uuid "86170bc6-3a58-4e79-b1f8-58f050ef766e")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "SW3")
 					(unit 1)
@@ -4406,7 +4406,7 @@
 			(uuid "79d6df3d-0200-45ad-9ccb-a4c32322263a")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR07")
 					(unit 1)
@@ -4491,7 +4491,7 @@
 			(uuid "b9f14728-ad34-4db2-b3a9-69abdc24ad50")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "J1")
 					(unit 1)
@@ -4595,7 +4595,7 @@
 			(uuid "bb9532c9-712f-4318-9f1b-db5a2f0a69d2")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D3")
 					(unit 1)
@@ -4699,7 +4699,7 @@
 			(uuid "10632f34-31f4-4294-a683-ec3a836801a7")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D9")
 					(unit 1)
@@ -4776,7 +4776,7 @@
 			(uuid "8d5e52ef-91c1-4582-be81-8729319ac4b2")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR05")
 					(unit 1)
@@ -4865,7 +4865,7 @@
 			(uuid "cc9e0492-60bb-4608-a739-ff92f78d6365")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "SW1")
 					(unit 1)
@@ -4969,7 +4969,7 @@
 			(uuid "6a8a2c27-f856-48f8-8307-5242ef3d3ef2")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D1")
 					(unit 1)
@@ -5057,7 +5057,7 @@
 			(uuid "db040a62-b75e-4d37-9e50-55119a710975")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "D5")
 					(unit 1)
@@ -5135,7 +5135,7 @@
 			(uuid "713c01b2-eed2-4e9e-aa35-4d09ada485a2")
 		)
 		(instances
-			(project "corapad_pcb"
+			(project "orpheuspad_pcb"
 				(path "/7995ec7a-c14b-437e-b354-3eb74052b7cb"
 					(reference "#PWR06")
 					(unit 1)

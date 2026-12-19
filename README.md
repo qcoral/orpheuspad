@@ -1,10 +1,10 @@
-# Corapad!
+# Orpheuspad!
 
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/qcoral/corapad/tree/main/pcb)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/qcoral/orpheuspad/tree/main/pcb)
 
-![picture of corapad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
+![picture of orpheuspad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
 
-Corapad is a 4 key macropad with a rotary encoder, an OLED Display. It also has 2 WS2812B Leds, and uses QMK firmware
+Orpheuspad is a 4 key macropad with a rotary encoder, an OLED Display. It also has 2 WS2812B Leds, and uses QMK firmware
 
 I designed this as a reference/example macropad for [hackpad](https://hackclub.hackpad.com), a program where you can learn how to design your own macropad and get it for free. It contains an implementation of every common part!
 

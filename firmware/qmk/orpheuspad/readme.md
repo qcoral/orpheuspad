@@ -1,6 +1,6 @@
-# corapad
+# orpheuspad
 
-![corapad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
+![orpheuspad](https://cdn.hackclub.com/019d0ee4-7ac7-7305-957e-0b8013fc038c/image.png)
 
 a 4-key macropad with an acrylic
 
@@ -10,11 +10,11 @@ a 4-key macropad with an acrylic
 
 Make example for this keyboard (after setting up your build environment):
 
-    make corapad:default
+    make orpheuspad:default
 
 Flashing example for this keyboard:
 
-    make corapad:default:flash
+    make orpheuspad:default:flash
 
 See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
 

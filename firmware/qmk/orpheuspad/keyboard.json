@@ -1,6 +1,6 @@
 {
     "manufacturer": "Alex Ren",
-    "keyboard_name": "corapad",
+    "keyboard_name": "orpheuspad",
     "maintainer": "qcoral",
     "bootloader": "rp2040",
     "build": {

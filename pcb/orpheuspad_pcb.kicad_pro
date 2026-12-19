@@ -509,7 +509,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "corapad_pcb.kicad_pro",
+    "filename": "orpheuspad_pcb.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -549,7 +549,7 @@
       "plot": "prod/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "corapad_pcb_final.step",
+      "step": "orpheuspad_pcb_final.step",
       "svg": "",
       "vrml": ""
     },
@@ -664,8 +664,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "corapad_pcb.kicad_sch",
-        "name": "corapad_pcb",
+        "filename": "orpheuspad_pcb.kicad_sch",
+        "name": "orpheuspad_pcb",
         "uuid": "7995ec7a-c14b-437e-b354-3eb74052b7cb"
       }
     ],
@@ -675,7 +675,7 @@
   "sheets": [
     [
       "7995ec7a-c14b-437e-b354-3eb74052b7cb",
-      "corapad_pcb"
+      "orpheuspad_pcb"
     ]
   ],
   "text_variables": {},

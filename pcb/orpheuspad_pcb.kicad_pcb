@@ -175,7 +175,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/54f86cd4-50fe-45fc-9562-7693be5bdf62")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -523,7 +523,7 @@
 		)
 		(path "/1ec2861a-d440-4c8d-8913-ea9d055b461d")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3613,7 +3613,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/c5decb4a-6496-488e-968a-286ddcd589d9")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3965,7 +3965,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/94c7ef8b-866a-4676-a9d1-5f0f1709350c")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4244,7 +4244,7 @@
 		)
 		(path "/5a86debc-c975-4c65-af7b-bd56767a3642")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4470,7 +4470,7 @@
 		)
 		(path "/8c2338af-5d53-45fd-86ec-896c55df3d4d")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4727,7 +4727,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/1b8111b6-5ee1-4967-ad71-226bcdc46624")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5079,7 +5079,7 @@
 		(property ki_fp_filters "RotaryEncoder*Switch*")
 		(path "/b4b423d6-31bb-4c45-93d3-b347e9dbe2a2")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7315,7 +7315,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/95abd033-4162-42e1-81ce-0ba62f50d953")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7693,7 +7693,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/9bbb016d-d4a6-400e-8df9-fb7000674e50")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8042,7 +8042,7 @@
 		)
 		(path "/90b042f1-fca7-4f63-9dc1-896f85dad22e")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8268,7 +8268,7 @@
 		)
 		(path "/61f9b887-648d-4f7a-97da-3d638c219f4b")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8505,7 +8505,7 @@
 		(property ki_fp_filters "LED?SK6812MINI?E?3.2x2.8mm?P1.5mm*")
 		(path "/1b0d9d14-11ec-4f09-b980-81a8ca20a0b7")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8945,7 +8945,7 @@
 		(property ki_fp_filters "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*")
 		(path "/d66f9983-1a0c-451e-a619-92db131e10eb")
 		(sheetname "/")
-		(sheetfile "corapad_pcb.kicad_sch")
+		(sheetfile "orpheuspad_pcb.kicad_sch")
 		(units
 			(unit
 				(name "A")

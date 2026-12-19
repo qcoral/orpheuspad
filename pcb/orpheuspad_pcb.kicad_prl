@@ -61,7 +61,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "corapad_pcb.kicad_prl",
+    "filename": "orpheuspad_pcb.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
